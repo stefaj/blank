@@ -1,0 +1,10 @@
+{"horizon_end": "2026-12-31", "records": [
+ {"type": "sales_order", "id": "SO1", "priority": 1, "due": "2026-12-01"},
+ {"type": "sales_order", "id": "SO2", "priority": 3, "due": "2027-02-01"},
+ {"type": "work_order", "id": "WO1", "so_id": "SO1", "sku": "A"},
+ {"type": "work_order", "id": "WO2", "so_id": "SO2", "sku": "B"},
+ {"type": "release", "sku": "A"},
+ {"type": "release", "sku": "B"},
+ {"type": "line", "id": "L1", "skus": ["A", "B"]},
+ {"type": "lifecycle", "event": "started"}
+]}
